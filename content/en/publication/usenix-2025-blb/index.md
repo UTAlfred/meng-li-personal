@@ -58,7 +58,7 @@ featured: true
 #   url: http://example.org
 
 url_pdf: 'https://www.usenix.org/conference/usenixsecurity25/presentation/xu-tianshi'
-url_code: ''
+url_code: 'https://github.com/PKU-SEC-Lab/SEC-PPDL-LIB'
 url_dataset: ''
 url_poster: ''
 url_project: ''

@@ -60,7 +60,7 @@ featured: false
 #   url: http://example.org
 
 url_pdf: ''
-url_code: ''
+url_code: 'https://github.com/PKU-SEC-Lab/SEC-PPDL-LIB'
 url_dataset: ''
 url_poster: ''
 url_project: ''
