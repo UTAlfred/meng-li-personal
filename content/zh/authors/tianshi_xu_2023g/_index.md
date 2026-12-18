@@ -42,7 +42,7 @@ education:
 social:
   - icon: globe
     icon_pack: fas
-    link: 'https://tianshi-xu.github.io/'
+    link: 'https://tianshixu.cn/'
   - icon: google-scholar
     icon_pack: ai
     link: 'https://scholar.google.com/citations?user=YS2vV5IAAAAJ&hl=zh-CN'
